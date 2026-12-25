@@ -1,0 +1,4 @@
+cond,transitions,increase,decrease,unchanged,unchanged_pct,within_one_pct,mean_change
+awake,135,44,15,76,56.3,96.3,0.22
+drowsy,90,30,5,55,61.1,100.0,0.26
+all,225,74,20,131,58.2,97.8,0.23

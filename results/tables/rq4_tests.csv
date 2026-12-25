@@ -1,0 +1,4 @@
+pair,mean_diff,ci_low,ci_high,p,p_holm
+History+Video vs HistoryOnly,0.1292,0.0275,0.2491,0.0479,0.0958
+History+Video vs Persistence,0.2281,0.1427,0.3178,0.0001,0.0002
+History+Video vs Extrapolation,-0.0261,-0.1438,0.0771,0.8904,0.8904

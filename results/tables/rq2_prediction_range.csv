@@ -1,0 +1,4 @@
+model,pred_low_pct,pred_high_pct,rep_low_pct,rep_high_pct,pred_mid_pct,exact_pct
+MIL-mean,6.5,6.1,12.8,18.4,68.8,16.1
+MIL-attn,6.9,7.9,12.8,18.4,68.5,17.2
+CopyForward,3.7,0.7,12.8,18.4,79.7,17.5

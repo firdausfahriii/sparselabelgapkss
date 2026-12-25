@@ -1,0 +1,7 @@
+model,cond,mean_signed_error,mean_pred,mean_reported
+MIL-mean,awake,1.04,4.87,3.83
+MIL-mean,drowsy,-1.73,5.58,7.31
+MIL-attn,awake,1.01,4.84,3.83
+MIL-attn,drowsy,-1.56,5.75,7.31
+CopyForward,awake,0.92,4.75,3.83
+CopyForward,drowsy,-1.7,5.61,7.31

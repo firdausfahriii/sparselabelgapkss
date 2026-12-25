@@ -1,0 +1,76 @@
+participant,model,mae,sessions
+A,MIL-mean,0.73,awake only
+C,MIL-mean,0.958,awake only
+D,MIL-mean,1.918,awake + drowsy
+E,MIL-mean,2.06,awake + drowsy
+F,MIL-mean,2.084,awake only
+G,MIL-mean,1.685,awake + drowsy
+H,MIL-mean,1.322,awake + drowsy
+J,MIL-mean,2.136,awake + drowsy
+K,MIL-mean,1.124,awake + drowsy
+L,MIL-mean,0.869,awake only
+N,MIL-mean,1.137,awake only
+O,MIL-mean,1.62,awake + drowsy
+P,MIL-mean,2.994,awake + drowsy
+Q,MIL-mean,2.724,awake + drowsy
+S,MIL-mean,2.926,awake + drowsy
+A,MIL-attn,0.697,awake only
+C,MIL-attn,1.434,awake only
+D,MIL-attn,1.9,awake + drowsy
+E,MIL-attn,1.975,awake + drowsy
+F,MIL-attn,2.412,awake only
+G,MIL-attn,1.597,awake + drowsy
+H,MIL-attn,1.543,awake + drowsy
+J,MIL-attn,1.413,awake + drowsy
+K,MIL-attn,1.285,awake + drowsy
+L,MIL-attn,0.899,awake only
+N,MIL-attn,1.123,awake only
+O,MIL-attn,1.363,awake + drowsy
+P,MIL-attn,3.041,awake + drowsy
+Q,MIL-attn,2.634,awake + drowsy
+S,MIL-attn,2.801,awake + drowsy
+A,CopyForward,1.088,awake only
+C,CopyForward,1.027,awake only
+D,CopyForward,1.854,awake + drowsy
+E,CopyForward,1.509,awake + drowsy
+F,CopyForward,1.926,awake only
+G,CopyForward,0.621,awake + drowsy
+H,CopyForward,1.378,awake + drowsy
+J,CopyForward,2.265,awake + drowsy
+K,CopyForward,1.238,awake + drowsy
+L,CopyForward,1.09,awake only
+N,CopyForward,1.93,awake only
+O,CopyForward,1.551,awake + drowsy
+P,CopyForward,2.924,awake + drowsy
+Q,CopyForward,2.657,awake + drowsy
+S,CopyForward,2.463,awake + drowsy
+A,SessionTypeMean,1.254,awake only
+C,SessionTypeMean,1.031,awake only
+D,SessionTypeMean,1.091,awake + drowsy
+E,SessionTypeMean,0.979,awake + drowsy
+F,SessionTypeMean,1.969,awake only
+G,SessionTypeMean,1.212,awake + drowsy
+H,SessionTypeMean,0.88,awake + drowsy
+J,SessionTypeMean,1.363,awake + drowsy
+K,SessionTypeMean,0.822,awake + drowsy
+L,SessionTypeMean,1.254,awake only
+N,SessionTypeMean,1.344,awake only
+O,SessionTypeMean,1.036,awake + drowsy
+P,SessionTypeMean,0.966,awake + drowsy
+Q,SessionTypeMean,1.32,awake + drowsy
+S,SessionTypeMean,1.63,awake + drowsy
+A,TrainMean,0.693,awake only
+C,TrainMean,0.902,awake only
+D,TrainMean,1.908,awake + drowsy
+E,TrainMean,2.3,awake + drowsy
+F,TrainMean,3.356,awake only
+G,TrainMean,0.874,awake + drowsy
+H,TrainMean,2.05,awake + drowsy
+J,TrainMean,2.101,awake + drowsy
+K,TrainMean,1.384,awake + drowsy
+L,TrainMean,0.693,awake only
+N,TrainMean,1.048,awake only
+O,TrainMean,1.9,awake + drowsy
+P,TrainMean,2.4,awake + drowsy
+Q,TrainMean,2.476,awake + drowsy
+S,TrainMean,2.606,awake + drowsy

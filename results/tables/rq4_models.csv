@@ -1,0 +1,5 @@
+model,description,mae,mae_sd,qwk,acc1,spearman
+Persistence,Repeat current rating,0.473,0.134,0.798,0.967,0.81
+HistoryOnly,Linear CORAL on past ratings,0.572,0.187,0.739,0.942,0.726
+History+Video,Past ratings + 16 video PCs,0.701,0.199,0.733,0.925,0.799
+Extrapolation,Continue last change,0.727,0.221,0.757,0.912,0.783

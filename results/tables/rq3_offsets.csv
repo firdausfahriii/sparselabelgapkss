@@ -1,0 +1,13 @@
+model,interval_min,offset,labeled_anchors,mae,mae_se,label
+MIL-mean,4,0,250,1.752,0.191,"4 min, offset 0"
+MIL-mean,8,0,125,1.752,0.209,"8 min, offset 0"
+MIL-mean,8,1,125,1.711,0.182,"8 min, offset 1"
+MIL-mean,12,0,100,1.88,0.186,"12 min, offset 0"
+MIL-mean,12,1,75,1.698,0.193,"12 min, offset 1"
+MIL-mean,12,2,75,1.757,0.197,"12 min, offset 2"
+CopyForward,4,0,250,1.701,0.172,"4 min, offset 0"
+CopyForward,8,0,125,1.725,0.199,"8 min, offset 0"
+CopyForward,8,1,125,1.713,0.173,"8 min, offset 1"
+CopyForward,12,0,100,1.771,0.203,"12 min, offset 0"
+CopyForward,12,1,75,1.665,0.204,"12 min, offset 1"
+CopyForward,12,2,75,1.793,0.179,"12 min, offset 2"
