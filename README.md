@@ -1,13 +1,12 @@
 # The Sparse-Label Gap: Ordinal Multiple-Instance Learning of KSS Progression from Facial Video on UL-DD
 
-Final project, Statistical Machine Learning, Department of Statistics, Institut Teknologi Sepuluh Nopember (ITS) — **Kelompok 9**.
+Final project, Statistical Machine Learning, Department of Statistics, Institut Teknologi Sepuluh Nopember (ITS) - **Kelompok 9**.
 
 Muhammad Fahri Firdaus · Arya Putra Bagus Tri Sulistyo · Al Faruq Dhiya Ridho · Rizki Okytriyani
 
 ![Pipeline](results/figures/fig1_pipeline.png)
 
 ## Summary
-
 Self-reported sleepiness on the nine-level **Karolinska Sleepiness Scale (KSS)** is collected only every four minutes in the University of Louisiana Drowsiness Dataset (UL-DD), so most of the facial video has no label. Instead of copying ratings forward, we attach each rating to a **causal bag** of 24 one-second face clips from the four minutes before it, embed the clips with a **frozen MARLIN** encoder, and train an **ordinal multiple-instance learning (MIL)** model with a **CORAL** head and a **soft temporal trend penalty** between consecutive bags. Models are evaluated with **leave-one-subject-out (LOSO)** cross-validation on 15 participants (25 sessions, 250 ratings).
 
 | Research question | Answer |
@@ -18,7 +17,6 @@ Self-reported sleepiness on the nine-level **Karolinska Sleepiness Scale (KSS)**
 | **RQ4** Does video help forecast the next rating? | No. Persistence (repeat the current rating) is best (MAE 0.47); adding video features makes forecasts worse (0.70). |
 
 ## Method
-
 | Step | Method |
 |---|---|
 | Face detection | RetinaFace (ResNet-50), 4 keyframes per clip with linear box interpolation, 224 × 224 square crop |
