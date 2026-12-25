@@ -78,3 +78,7 @@ UL-DD is distributed under a restricted Data Usage Agreement. **This repository 
 If you use this code, please also cite the dataset:
 
 > M. Bodaghi, M. Hosseini, R. Gottumukkala, R. T. Bhupatiraju, I. Ahmad, and M. Gabbouj, "A multimodal drowsiness dataset using video, biometric, and behavioral data," *Sci. Data*, vol. 13, Art. no. 506, 2026, doi: 10.1038/s41597-025-06540-1.
+
+## Authors
+Muhammad Fahri Firdaus,  Arya Putra Bagus Tri Sulistyo, Al Faruq Dhiya Ridho, Rizki Okytriyani
+Department of Statistics, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia
