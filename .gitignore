@@ -1,0 +1,23 @@
+# Dataset and anything derived from individual participants (UL-DD Data Usage Agreement)
+Dataset SML/
+UL-DD_work/
+data/
+*.mp4
+*.avi
+*.npz
+*.npy
+step3*/
+step4*
+bag_dataset*
+# Per-anchor predictions contain KSS labels
+*_pred_*.csv
+rq*_curves_*.csv
+rq*_tuning_*.csv
+folds/
+photo_figures/
+face_figures/
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store

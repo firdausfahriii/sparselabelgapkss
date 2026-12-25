@@ -1,0 +1,12 @@
+# Run in Google Colab (Python 3, T4 GPU). Versions were not pinned during the project.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+opencv-python
+tqdm
+torch
+retina-face
+onnxruntime-gpu
+marlin-pytorch
